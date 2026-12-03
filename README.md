@@ -39,7 +39,9 @@
 
 <br/>
 
-<img align="right" width="240"src="./WhatsApp%20Image%202026-12-03%20at%2019.26.43.jpeg"
+<img align="right" width="240" src="./WhatsApp%20Image%202026-12-03%20at%2019.26.43.jpeg" alt="Corvo em preto e branco" />
+
+I am a **Computer Science** student at **PUC Goiás**, ...
 I am a **Computer Science** student at **PUC Goiás**, drawn to the hidden machinery behind every screen: the logic that drives a world, the systems that keep it alive, and the code that no player ever sees.
 
 My path walks two roads. On one, **backend development**: building the quiet, solid foundations that applications stand on. On the other, **game development**: crafting mechanics, game loops and worlds born from darkness and imagination.
